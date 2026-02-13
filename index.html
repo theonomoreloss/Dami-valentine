@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Dammy ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+            text-align: center;
+            color: #333;
+        }
+        .page {
+            padding: 50px 20px;
+            min-height: 100vh;
+        }
+        h1 {
+            font-size: 40px;
+        }
+        p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.6;
+        }
+        img {
+            width: 300px;
+            border-radius: 20px;
+            margin-top: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .button {
+            margin-top: 30px;
+            padding: 15px 30px;
+            background-color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page" id="page1">
+    <h1>Hi My Love ❤️</h1>
+    <p>I have something special for you...</p>
+    <button class="button" onclick="nextPage()">Click Here</button>
+</div>
+
+<div class="page hidden" id="page2">
+    <h1>My Beautiful Dammy 💕</h1>
+    <img src="https://i.postimg.cc/gj9KwrX5/IMG-3617.png">
+    <p>You are the most beautiful part of my world.</p>
+    <button class="button" onclick="nextPage2()">One More Thing...</button>
+</div>
+
+<div class="page hidden" id="page3">
+    <h1>A Letter To You 💌</h1>
+    <img src="https://i.postimg.cc/P58ryxPy/IMG-3480.jpg">
+    <p>
+    My Dammy,<br><br>
+    From the very first day you came into my life, everything changed.
+    Not loudly. Not dramatically.
+    But softly… beautifully… permanently.<br><br>
+
+    You are not just someone I love.
+    You are someone I admire.
+    Someone I pray for.
+    Someone I see my future with.<br><br>
+
+    I may not always have everything figured out.
+    But what I will always have…
+    Is a heart that chooses you.<br><br>
+
+    Happy Valentine’s Day ❤️<br><br>
+    Forever yours,<br>
+    <strong>Theophilus</strong>
+    </p>
+</div>
+
+<script>
+function nextPage() {
+    document.getElementById("page1").classList.add("hidden");
+    document.getElementById("page2").classList.remove("hidden");
+}
+function nextPage2() {
+    document.getElementById("page2").classList.add("hidden");
+    document.getElementById("page3").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
